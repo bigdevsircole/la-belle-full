@@ -1,0 +1,134 @@
+
+        :root {
+            --deep-blue: #0a1930;
+            --gold: #c6a96c;
+            --light-gold: #d6c9a8;
+            --dark-gold: #8b7447;
+        }
+        
+        body {
+            font-family: 'Playfair Display', serif;
+            color: #333;
+            background-color: #dcdcf8;
+        }
+        
+        .bg-deep-blue {
+            background-color: var(--deep-blue);
+        }
+        
+        .bg-gold {
+            background-color: var(--gold);
+        }
+        
+        .text-gold {
+            color: var(--gold);
+        }
+        
+        .text-deep-blue {
+            color: var(--deep-blue);
+        }
+        
+        .btn-gold {
+            background-color: var(--gold);
+            color: var(--deep-blue);
+            font-weight: 600;
+        }
+        
+        .btn-gold:hover {
+            background-color: var(--dark-gold);
+            color: white;
+        }
+        
+        .navbar {
+            padding: 15px 0;
+            transition: all 0.3s ease;
+        }
+        
+        .navbar-brand {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+        
+        .nav-link {
+            color: white !important;
+            font-weight: 500;
+            margin: 0 10px;
+        }
+        
+        .nav-link:hover {
+            color: var(--gold) !important;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(10, 25, 48, 0.8), rgba(10, 25, 48, 0.8)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVzdGF1cmFudHxlbnwwfHwwfHx8MA%3D%3D&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 150px 0 100px 0;
+            color: white;
+        }
+        
+        .section-padding {
+            padding: 80px 0;
+        }
+        
+        .menu-item {
+            border-left: 3px solid var(--gold);
+            padding-left: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .price {
+            color: var(--gold);
+            font-weight: 700;
+        }
+        
+        .testimonial-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            margin: 15px;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            color: #555;
+        }
+        
+        .footer {
+            background-color: var(--deep-blue);
+            color: white;
+            padding: 60px 0 30px 0;
+        }
+        
+        .footer a {
+            color: var(--light-gold);
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            color: var(--gold);
+            text-decoration: underline;
+        }
+        
+        .social-icon {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            color: var(--light-gold);
+        }
+        
+        .social-icon:hover {
+            color: var(--gold);
+        }
+        
+        .booking-form {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .form-control:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 0.25rem rgba(198, 169, 108, 0.25);
+        }
